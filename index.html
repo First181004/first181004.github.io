@@ -57,7 +57,7 @@ h3,h4{font-weight:600}
 
 /* ---------- Navigation ---------- */
 .nav{position:sticky;top:16px;z-index:20;margin-top:34px;height:67px;padding-inline:26px 25px;border-radius:26px;background:var(--ink);color:var(--white);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
-.nav{box-shadow:0 0 0 1px #ffffff2e} /* keeps its edge visible over dark panels */
+.nav{box-shadow:0 0 0 3px var(--white)} /* white edge: stands out over dark panels, disappears on white */
 .logo{font:600 23.700px/1 var(--head);white-space:nowrap}
 #menu{display:flex;gap:26px}
 #menu a{padding-block:4px 0;border-bottom:2px solid transparent;font-weight:400;font-size:16px;line-height:1.300;white-space:nowrap;transition:color .2s}
@@ -208,7 +208,7 @@ figcaption::before{content:"";width:6px;height:6px;border-radius:50%;background:
   body{font-size:16px}
   .nav{margin-top:16px;top:10px;grid-template-columns:1fr auto auto;gap:10px;padding-inline:22px 12px}
   #menu-btn{display:grid;place-items:center;width:44px;height:44px}
-  #menu{display:none;position:absolute;left:0;right:0;top:75px;padding:12px;border-radius:22px;background:var(--ink)}
+  #menu{display:none;position:absolute;left:0;right:0;top:75px;padding:12px;border-radius:22px;background:var(--ink);box-shadow:0 0 0 3px var(--white)}
   #menu.open{display:grid;gap:0}
   #menu a{padding:12px 14px;border:0;font-size:17px}
   .hero{grid-template-columns:1fr;padding-top:28px}
@@ -221,6 +221,7 @@ figcaption::before{content:"";width:6px;height:6px;border-radius:50%;background:
   .road li::after{left:-36px;top:36px}
   .skills{grid-template-columns:1fr;padding:28px 22px}
   .skills>div:nth-child(n){border:0;padding:0}
+  .skills>div:nth-child(n+2){border-top:1px solid #5c5c5c;margin-top:30px;padding-top:28px}
   .projects>li{grid-template-columns:51px 1fr;gap:18px 14px;align-items:start}
   .projects .shot{grid-column:1/-1;grid-row:1}
   .shots{grid-template-columns:1fr}
@@ -478,7 +479,7 @@ figcaption::before{content:"";width:6px;height:6px;border-radius:50%;background:
     'exp.3d': 'ตุลาคม 2025–2026', 'exp.3': 'UX/UI Designer (พาร์\u2060ต\u2060ไทม์) ที่ Lailaolab ICT Solutions',
     'exp.4d': 'ตุลาคม 2026', 'exp.4': 'จบปริญญาตรี สาขาพัฒนาโปรแกรม จากมหาวิทยาลัยแห่งชาติลาว',
     'skill.q1': 'การออกแบบไม่ได้ขึ้น\u2060อยู่กับแค่ความสวยงาม', 'skill.q2': 'แต่ยังรวมถึงประสิทธิภาพในการใช้งานด้วย',
-    'skill.sub': 'ทักษะและเครื่องมือที่ผมใช้ในการสร้างสรรค์ผลงานให้เกิดขึ้นจริง', 'skill.skill': 'ทักษะ', 'skill.tools': 'เครื่องมือ',
+    'skill.sub': 'ทักษะและเครื่องมือที่ผมใช้ในการสร้างสรรค์ผล\u2060งานให้เกิดขึ้นจริง', 'skill.skill': 'ทักษะ', 'skill.tools': 'เครื่องมือ',
     'p1.s': 'ข้อมูลทุนการศึกษาและชุมชนศิษย์เก่า',
     'p1.d': 'เว็บไซต์ให้ข้อมูลทุนการศึกษาในประเทศญี่ปุ่นอย่างละเอียด พร้อมสร้างชุมชนสำหรับผู้ที่กำลังรับทุนและศิษย์เก่าที่เรียนจบแล้ว',
     'p2.s': 'เข้าถึงบริการภาครัฐได้ในที่เดียว',
